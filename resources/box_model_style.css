@@ -1,0 +1,59 @@
+/*
+  white: #FFFFFF
+  accent 1: #797676
+  accent 2: #755C5C
+*/
+
+body {
+  background-color: #FFFFFF;
+  padding: 0 48px 48px 48px;
+  font-size: 18px;
+}
+
+h1, h2, h3 {
+  color: #797676;
+}
+
+h1 {
+  text-align: center;
+}
+
+th, td {
+  border-color: #755C5C;
+  border-style: dotted;
+  border-width: 4px;
+  padding: 10px;
+  }
+
+  table {
+    border-collapse: collapse;
+  }
+
+a {
+  color: #797676;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #755C5C;
+}
+
+p.content {
+  background-color: #797676;
+  color: #FFFFFF;
+  width: 1300px;
+  padding: 8px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: #755C5C;
+}
+
+div {
+  background-color: #797676;
+  width: 646px;
+  padding: 12px;
+  border-style: double;
+  border-width: 15px;
+  border-color: #755C5C;
+}

@@ -1,0 +1,58 @@
+/*
+  white: #FFFFFF
+  accent 1, tan: #D9CEC1
+  accent 2, blue gray: #7C8EA6
+  accent 3, dark: #261D1A
+  accent 4, light gray: #DBDBD5
+  accent 6, green: #9EA67C
+  accent 7, other blue gray: #627082
+*/
+
+body {
+  background-color: #DBDBD5;
+  padding: 0 48px 48px 48px;
+  font-size: 18px;
+}
+
+a {
+  color: #627082;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #7C8EA6;
+}
+
+h1, h2, h3, h4 {
+  color: #261D1A;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+p.picture {
+  text-align: center;
+}
+
+p.paragraph {
+  text-align: center;
+}
+
+th, td {
+  border-color: #7C8EA6;
+  border-style: solid;
+  border-collapse: collapse;
+  border-width: 4px;
+  padding: 9px;
+  text-align: center;
+}
+
+div {
+  padding: 12px;
+  border-style: dotted;
+  width: 696px;
+  border-width: 8px;
+  border-color: #9EA67C;
+}
